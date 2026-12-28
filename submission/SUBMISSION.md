@@ -23,4 +23,5 @@ Next.js 15, React 19, TypeScript, libSQL/SQLite, PostgreSQL 16 (RLS migration), 
 - All hotel records (`PH-214`, Palm House Hotel, Saigon Harbor Suites, `§4.2`) are fictional training fixtures. Zero real financial transactions occur.
 - No live external Gemini/OpenAI or Agora RTC credentials were provisioned in this local environment; the platform transparently reports **Scripted practice** and uses authenticated SSE text rooms by default.
 - Pricing (`$99/$299/mo`) and unit economics (~`$0.098/session` est.) are hypotheses awaiting pilot validation. No real customers or revenue are claimed.
-- **External submission status:** NOT SUBMITTED automatically (requires user-authorized Devpost account, GitHub repo, and public demo hosting/video upload).
+- **GitHub Repository:** https://github.com/MustafaMoin/ShiftRelay (`main`, CI green)
+- **External submission status:** NOT SUBMITTED automatically (demo video upload and Devpost submission left for user per request).

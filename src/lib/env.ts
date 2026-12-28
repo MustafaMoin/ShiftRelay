@@ -6,13 +6,45 @@ export const env = {
     return process.env.NODE_ENV === "production";
   },
   get appUrl() {
-    return process.env.APP_URL ?? "http://127.0.0.1:3000";
+    if (process.env.APP_URL) return process.env.APP_URL.replace(/\/+$/, "");
+    if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
+      return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+    }
+    if (process.env.VERCEL_URL) {
+      return `https://${process.env.VERCEL_URL}`;
+    }
+    return "http://127.0.0.1:3000";
   },
   get buildId() {
     return process.env.APP_BUILD_ID ?? "shiftrelay-1.0.0";
   },
+  get isVercel() {
+    return process.env.VERCEL === "1";
+  },
   get databaseUrl() {
-    return process.env.DATABASE_URL ?? "file:./database/shiftrelay.db";
+    const configured = process.env.DATABASE_URL;
+    if (configured) {
+      if (process.env.VERCEL === "1" && configured.startsWith("file:./")) {
+        return "file:/tmp/shiftrelay.db";
+      }
+      return configured;
+    }
+    return process.env.VERCEL === "1" ? "file:/tmp/shiftrelay.db" : "file:./database/shiftrelay.db";
+  },
+  get databaseMode(): "libsql_remote" | "sqlite_ephemeral_tmp" | "sqlite_local" {
+    const url = this.databaseUrl;
+    if (url.startsWith("libsql:") || url.startsWith("https:") || url.startsWith("http:")) {
+      return "libsql_remote";
+    }
+    if (url.startsWith("file:/tmp/")) {
+      return "sqlite_ephemeral_tmp";
+    }
+    return "sqlite_local";
+  },
+  get autoSeedEmptyDb() {
+    if (process.env.AUTO_SEED_EMPTY_DB === "false") return false;
+    if (process.env.AUTO_SEED_EMPTY_DB === "true") return true;
+    return process.env.VERCEL === "1";
   },
   get databaseAuthToken() {
     return process.env.DATABASE_AUTH_TOKEN || undefined;

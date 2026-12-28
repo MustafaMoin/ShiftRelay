@@ -11,6 +11,7 @@ export async function GET() {
       status: "healthy",
       buildId: env.buildId,
       database: "connected",
+      databaseMode: env.databaseMode,
       capabilities: getPublicCapabilities(),
       timestamp: new Date().toISOString(),
     });

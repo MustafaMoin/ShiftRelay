@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const isProd = process.env.NODE_ENV === "production";
-const useTlsHeaders = process.env.COOKIE_SECURE === "true";
+const useTlsHeaders =
+  process.env.COOKIE_SECURE === "true" || process.env.VERCEL_ENV === "production";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -10,6 +11,9 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   serverExternalPackages: ["@libsql/client", "pdf-parse"],
+  outputFileTracingIncludes: {
+    "/**": ["./database/migrations/*.sql"],
+  },
   async headers() {
     const scriptSrc = isProd
       ? "script-src 'self' 'unsafe-inline'"

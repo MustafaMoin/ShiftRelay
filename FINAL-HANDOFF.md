@@ -8,8 +8,9 @@
 ## Summary of Release Status
 - **Competition Build:** `VERIFIED` locally (playable flagship + replay + deck + MP4 walkthrough + offline HTML backup + submission copy).
 - **Full Product Platform:** `VERIFIED` locally across **all 12 complete playable scenarios (`EP 01–12` + Path D)**, 13 versioned policies, 2-org RBAC isolation, Policy Studio, Scenario Builder, Analytics CSV, Auth/MFA, EN/VI i18n, and SSE supervisor room.
+- **GitHub Repository:** https://github.com/MustafaMoin/ShiftRelay (`main`, author `MustafaMoin`, CI run `52331675715` PASS)
 - **External Integrations (Live Cloud):** `BLOCKED` pending user-supplied `GEMINI_API_KEY` / `OPENAI_API_KEY`, `AGORA_APP_ID` / `AGORA_APP_CERTIFICATE`, `RESEND_API_KEY` / `SMTP_URL`, `STRIPE_SECRET_KEY`.
-- **External Deployment & Submission:** `BLOCKED` (no GitHub push, hosting publish, YouTube upload, or Devpost portal submission executed without user authorization/credentials). `vercel.json` is pre-configured (`sin1`).
+- **External Deployment & Submission:** Vercel-ready (`vercel.json` `sin1`, `outputFileTracingIncludes` for SQL migrations, `/tmp` fallback + auto-seed + `VERCEL_PROJECT_PRODUCTION_URL` fallback); awaiting user Vercel sign-in for live deploy, plus user demo video upload and Devpost portal submit.
 
 ## Run Locally
 ```powershell

@@ -8,7 +8,8 @@
 - [x] Recorded MP4 demo video (`demo/ShiftRelay-Demo.mp4`) + captions (`demo/ShiftRelay-Demo.srt`)
 - [x] Self-contained offline HTML backup (`demo/ShiftRelay-Offline-Demo.html`)
 - [x] Full source code, migrations, seed data, lockfile, Docker, CI, tests, documentation
-- [ ] Public GitHub repository push *(BLOCKED — requires user GitHub auth)*
-- [ ] Public live hosting URL *(BLOCKED — requires authorized hosting account + secrets)*
-- [ ] Video upload to YouTube/Vimeo *(BLOCKED — requires user account)*
-- [ ] Final Devpost portal submission click *(BLOCKED — requires user account)*
+- [x] Public GitHub repository push (`https://github.com/MustafaMoin/ShiftRelay`, `main`, commit `b3b60e1`, author `MustafaMoin`)
+- [x] GitHub Actions CI green (`ShiftRelay AI CI` run `52331675715`)
+- [ ] Public live hosting URL *(Pending Vercel plugin sign-in / env vars)*
+- [ ] Video upload to YouTube/Vimeo *(Excluded per user — ready at `demo/ShiftRelay-Demo.mp4` + `.srt`)*
+- [ ] Final Devpost portal submission click *(Excluded per user — copy ready in `submission/SUBMISSION.md`)*

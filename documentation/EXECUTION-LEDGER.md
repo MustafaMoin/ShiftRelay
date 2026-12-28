@@ -26,5 +26,5 @@ Status labels: `VERIFIED` | `IMPLEMENTED BUT UNVERIFIED` | `IN PROGRESS` | `BLOC
 | REQ-20 | Pitch deck (PPTX + PDF), live demo video & copy | VERIFIED | `presentation/*.pptx`, `*.pdf`, **75.7s live-cursor `demo/ShiftRelay-Demo.mp4`**, synced `.srt`, `submission/` |
 | REQ-21 | Business model, unit economics & research | VERIFIED | `business/BUSINESS-MODEL.md`, `financial-model.csv`, `MARKET-RESEARCH.md` |
 | REQ-22 | Complete documentation + audit JSON proofs | VERIFIED | Docs + `documentation/a11y-audit.json` + `documentation/lighthouse-report.json` |
-| REQ-23 | Docker, CI, clean-ZIP extraction test | VERIFIED | `ShiftRelay-AI-Complete.zip` packaged, audited, clean-extracted & verified |
-| REQ-24 | External live deployment / API keys / Devpost submit | BLOCKED | Needs user-authorized hosting (Vercel/Postgres/Upstash), live AI/Agora/Resend/Stripe keys, video upload, Devpost account |
+| REQ-23 | Docker, CI, GitHub push & clean-ZIP extraction test | VERIFIED | Pushed to `github.com/MustafaMoin/ShiftRelay` (`MustafaMoin`), CI green (`52331675715`), ZIP clean-extracted & verified |
+| REQ-24 | Vercel live deploy / API keys / Devpost submit | BLOCKED | Vercel-ready hardening committed; awaiting user Vercel plugin sign-in for live deploy (video upload & Devpost submit excluded per user) |

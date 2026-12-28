@@ -5,6 +5,8 @@ import { env } from "./env";
 
 let clientInstance: Client | null = null;
 let migratedUrl: string | null = null;
+let readyUrl: string | null = null;
+let seedPromise: Promise<void> | null = null;
 
 function resolveDbUrl(): string {
   const raw = env.databaseUrl;
@@ -28,19 +30,51 @@ export function getDb(): Client {
       authToken: env.databaseAuthToken,
     });
     migratedUrl = url;
+    readyUrl = null;
   }
   return clientInstance;
 }
 
 export async function ensureDbReady(): Promise<Client> {
   const db = getDb();
-  await db.execute("PRAGMA foreign_keys = ON;");
+  const url = migratedUrl ?? "";
+  if (readyUrl === url) {
+    return db;
+  }
+
+  await db.execute("PRAGMA foreign_keys = ON;").catch(() => {});
   const check = await db.execute(
     "SELECT name FROM sqlite_master WHERE type='table' AND name='schema_migrations'"
   );
   if (check.rows.length === 0) {
     await runMigrations(db);
   }
+
+  // Mark ready before optional seed to avoid re-entrant recursion when seedDatabase() calls queryOne/executeSql
+  readyUrl = url;
+
+  if (env.autoSeedEmptyDb && !seedPromise) {
+    seedPromise = (async () => {
+      try {
+        const orgCheck = await db.execute(
+          "SELECT id FROM organizations WHERE slug = 'palm-house' LIMIT 1"
+        );
+        if (orgCheck.rows.length === 0) {
+          const { seedDatabase } = await import("../../database/seeds/seed-data");
+          await seedDatabase();
+        }
+      } catch (err) {
+        readyUrl = null;
+        throw err;
+      } finally {
+        seedPromise = null;
+      }
+    })();
+    await seedPromise;
+  } else if (seedPromise) {
+    await seedPromise;
+  }
+
   return db;
 }
 
@@ -117,4 +151,6 @@ export async function resetDbClientForTests(): Promise<void> {
   }
   clientInstance = null;
   migratedUrl = null;
+  readyUrl = null;
+  seedPromise = null;
 }

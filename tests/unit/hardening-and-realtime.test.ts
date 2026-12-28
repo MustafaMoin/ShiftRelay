@@ -10,6 +10,7 @@ import {
 import { publishHandoffEvent, subscribeToHandoff } from "@/modules/handoff/realtime";
 import { issueSupervisorRtcGrant } from "@/integrations/agora/rtc";
 import { createPlanCheckout } from "@/integrations/billing/stripe";
+import { env } from "@/lib/env";
 import { extractPolicyDocument } from "@/modules/policy/extractor";
 import { FLAGSHIP_SCENARIOS } from "@/modules/simulation/scenarios-data";
 import { matchFreeTextToChoice } from "@/modules/simulation/engine";
@@ -143,6 +144,32 @@ describe("Real-Time Handoff Hub & Agora RTC Token Adapter", () => {
       expect(checkout.checkoutUrl).toBeNull();
     } finally {
       if (prevKey) process.env.STRIPE_SECRET_KEY = prevKey;
+    }
+  });
+
+  it("switches DB to /tmp and resolves Vercel production URL safely when VERCEL=1", () => {
+    const prevVercel = process.env.VERCEL;
+    const prevDb = process.env.DATABASE_URL;
+    const prevApp = process.env.APP_URL;
+    const prevProdHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+    try {
+      process.env.VERCEL = "1";
+      process.env.DATABASE_URL = "file:./database/shiftrelay.db";
+      delete process.env.APP_URL;
+      process.env.VERCEL_PROJECT_PRODUCTION_URL = "shiftrelay-demo.vercel.app";
+      expect(env.databaseUrl).toBe("file:/tmp/shiftrelay.db");
+      expect(env.databaseMode).toBe("sqlite_ephemeral_tmp");
+      expect(env.appUrl).toBe("https://shiftrelay-demo.vercel.app");
+      expect(env.autoSeedEmptyDb).toBe(true);
+    } finally {
+      if (prevVercel === undefined) delete process.env.VERCEL;
+      else process.env.VERCEL = prevVercel;
+      if (prevDb === undefined) delete process.env.DATABASE_URL;
+      else process.env.DATABASE_URL = prevDb;
+      if (prevApp === undefined) delete process.env.APP_URL;
+      else process.env.APP_URL = prevApp;
+      if (prevProdHost === undefined) delete process.env.VERCEL_PROJECT_PRODUCTION_URL;
+      else process.env.VERCEL_PROJECT_PRODUCTION_URL = prevProdHost;
     }
   });
 });

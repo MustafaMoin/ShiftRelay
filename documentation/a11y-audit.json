@@ -1,0 +1,132 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "label": "Landing",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/simulate/missing-booking",
+      "label": "Simulation Active",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/pricing",
+      "label": "Pricing",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "label": "Login",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/register",
+      "label": "Register",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/verify-email",
+      "label": "Verify Email",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/reset-password",
+      "label": "Reset Password",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/dashboard",
+      "label": "Dashboard (Guest)",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "label": "Privacy",
+      "totalViolations": 0,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "label": "Terms",
+      "totalViolations": 0,
+      "violations": []
+    }
+  ],
+  "zoom200": [
+    {
+      "route": "/",
+      "scrollWidth": 720,
+      "innerWidth": 720,
+      "pass": true
+    },
+    {
+      "route": "/simulate/missing-booking",
+      "scrollWidth": 720,
+      "innerWidth": 720,
+      "pass": true
+    },
+    {
+      "route": "/pricing",
+      "scrollWidth": 720,
+      "innerWidth": 720,
+      "pass": true
+    },
+    {
+      "route": "/dashboard",
+      "scrollWidth": 720,
+      "innerWidth": 720,
+      "pass": true
+    }
+  ],
+  "keyboardFocus": [
+    {
+      "tag": "A",
+      "text": "Skip to content",
+      "outline": "solid"
+    },
+    {
+      "tag": "A",
+      "text": "ShiftRelay\nAI\nHome",
+      "outline": "solid"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Handbook",
+      "outline": "solid"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "VI",
+      "outline": "solid"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "1\nI\u2019m sorry for the wait. May ",
+      "outline": "solid"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "2\nI\u2019ll refund you right away.",
+      "outline": "solid"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "3\nLet me search under your nam",
+      "outline": "solid"
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "outline": "solid"
+    }
+  ]
+}

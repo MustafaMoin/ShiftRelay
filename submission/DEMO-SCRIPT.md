@@ -1,0 +1,10 @@
+# 120-SECOND DEMO SCRIPT & STORYBOARD
+
+| Time | Visual / Action | Spoken Script | Mode Label |
+|---|---|---|---|
+| **0:00–0:15** | Hero: Palm House lobby, 22:14, Maya Chen holding receipt | "It's 22:14 at Palm House Hotel. Maya already paid for two nights—and her booking isn't showing up. New receptionists usually learn how to handle this on live guests." | Fictional case |
+| **0:15–0:35** | Click **Begin shift** → open Handbook `§4.2` → press `2` (*I'll refund you right away*) → corrective apology/supervisor → `22:19` | "Promise a refund immediately and Maya expects a payout date. Our deterministic engine logs the unauthorized promise under Policy §4.2.3—zero real money moves—and scores 50 out of 100." | Scripted practice |
+| **0:35–1:00** | Click **Replay opening** → open **Booking desk** (`Maya Chen` empty → `PH-214` verified) → choose `1`→`1`→`1`→`1`→`1` | "Now rewind the exact opening without losing Take 1. Ask empathetically for PH-214, verify payment in the partner channel, confirm room 608, and give clear directions." | Scripted + live DB |
+| **1:00–1:20** | Side-by-side receipt view (`50` vs `100`) → click **View decisions** → **Replay from here** at Step 5 → key only (`85`) | "Compare 50 against 100 side by side, then fork just before the final sentence to test giving only the key—85 out of 100. All three takes stay immutable and pinned to §4.2 v1." | Verified state |
+| **1:20–1:40** | Toggle **VI / EN**, open `/trainer` handoff queue, show `/trainer/policies` & Saigon Harbor `§2.1` | "Switch English to Vietnamese mid-shift. Escalate to a live supervisor over SSE—or optional Agora RTC—and upload a second hotel's own handbook with strict tenant isolation." | Live DB + SSE |
+| **1:40–2:00** | Open `/pricing` slider (`$99` Starter, ~$0.098/session est.) | "We test $99/month Starter per property, targeting 70%+ gross margins, starting with a two-week Ho Chi Minh City hotel pilot: 10 trainees, 1 supervisor. ShiftRelay AI—rewind the shift, master the policy." | Pricing hypothesis |

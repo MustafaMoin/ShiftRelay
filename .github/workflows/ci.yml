@@ -1,0 +1,29 @@
+name: ShiftRelay AI CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: file:./database/ci-test.db
+      ENABLE_DEMO_CREDENTIALS: "true"
+      SESSION_SECRET: ci-only-secret-value-at-least-32-chars-long
+      MFA_ENCRYPTION_KEY: ci-only-mfa-key-value-at-least-32-chars-long
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm run db:migrate
+      - run: npm run db:seed
+      - run: npm run db:seed
+      - run: npm test
+      - run: npm run build

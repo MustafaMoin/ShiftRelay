@@ -1,0 +1,50 @@
+{
+  "name": "shiftrelay-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShiftRelay AI — Policy-grounded hospitality workforce simulation, decision replay, and live supervisor coaching platform.",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3000",
+    "lint": "eslint src --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed": "tsx scripts/seed.ts",
+    "db:reset": "tsx scripts/reset-db.ts",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "python tests/e2e/run_e2e.py",
+    "verify": "npm run typecheck && npm run db:migrate && npm run db:seed && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@libsql/client": "^0.18.0",
+    "agora-token": "^2.0.7",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.511.0",
+    "next": "15.5.31",
+    "pdf-parse": "1.1.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "@types/pdf-parse": "1.1.4",
+    "@types/react": "19.1.17",
+    "@types/react-dom": "19.1.11",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "pptxgenjs": "^4.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+Plan,MonthlyPriceUSD,Seats,IncludedSessions,AiCostPerSessionUSD,VoiceCostPerSessionUSD,InfraPerSessionUSD,TotalVarCostPerSessionUSD,MonthlyVarCostUSD,GrossProfitUSD,GrossMarginPct,Notes
+Starter (Scripted/Browser Voice),99,10,100,0.000,0.000,0.008,0.008,0.80,98.20,99.2%,"Zero external API cost; browser Web Speech"
+Starter (Gemini Flash + Managed Voice),99,10,100,0.018,0.065,0.015,0.098,9.80,89.20,90.1%,"Hypothesis — validate measured minutes"
+Starter (Premium LLM + Realtime Voice),99,10,100,0.090,0.140,0.025,0.255,25.50,73.50,74.2%,"Still above 70% gross margin target"
+Professional (Mid Case),299,40,400,0.018,0.065,0.015,0.098,39.20,259.80,86.9%,"Excludes support & onboarding"
+Professional (High Case),299,40,400,0.090,0.140,0.025,0.255,102.00,197.00,65.9%,"Below 70% ceiling — re-price or cap voice"
+Enterprise (Custom),0,100,1000,0.018,0.065,0.015,0.098,98.00,0,0%,"Custom SLA pricing"

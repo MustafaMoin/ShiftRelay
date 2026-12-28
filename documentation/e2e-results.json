@@ -1,0 +1,30 @@
+{
+  "baseUrl": "http://127.0.0.1:3000",
+  "results": [
+    "PASS: Landing hero above-the-fold CTA + images loaded at 1440x900",
+    "PASS: Booking desk name-only empty + partner PH-214 verified",
+    "PASS: Mid-session EN/VI switching preserved turn",
+    "PASS: Path A unauthorized refund scored 50/100 with review flag",
+    "PASS: Replay + refresh survival + [50, 100] side-by-side comparison",
+    "PASS: Forked Take 3 produced score 85/100 (displayed pair: ['50', '85'])",
+    "PASS: Trainee login + dashboard rendered",
+    "PASS: Server-side RBAC blocks trainee from analytics & platform admin APIs (403)",
+    "PASS: All 12 playable scenarios (EP 01-12) loaded with zero overflow or broken images",
+    "PASS: Zero horizontal overflow across all 12 viewports",
+    "PASS: Two-context supervisor live handoff accept & return control",
+    "PASS: Cross-tenant API isolation verified (Saigon Harbor sees \u00a72.1 only)",
+    "PASS: Offline self-contained HTML backup verified with offline=True"
+  ],
+  "latenciesMs": [
+    [
+      "landing_load",
+      1575.3
+    ],
+    [
+      "sim_turn_click",
+      180.9
+    ]
+  ],
+  "consoleErrors": [],
+  "failedRequests5xx": []
+}

@@ -1,0 +1,140 @@
+/* =====================================================================
+   ShiftRelay AI — After Hours Design System Tokens
+   ===================================================================== */
+
+@font-face {
+  font-family: "DM Sans Local";
+  src: url("/fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces Local";
+  src: url("/fonts/fraunces-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces Local";
+  src: url("/fonts/fraunces-vietnamese-wght-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169,
+    U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309,
+    U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+:root {
+  /* Core Palette — After Hours */
+  --sr-bg: #071318;
+  --sr-bg-deep: #040c10;
+  --sr-petrol: #10242b;
+  --sr-surface: #112329;
+  --sr-surface-elev: #152b33;
+  --sr-surface-2: #203a42;
+  --sr-surface-glass: rgba(12, 26, 32, 0.78);
+  --sr-surface-glass-hover: rgba(33, 49, 58, 0.92);
+
+  /* Accent */
+  --sr-gold: #f1c58a;
+  --sr-gold-strong: #f6d3a3;
+  --sr-gold-muted: rgba(241, 197, 138, 0.16);
+  --sr-gold-border: rgba(241, 197, 138, 0.42);
+  --sr-on-gold: #091415;
+
+  /* Ink */
+  --sr-ink: #f5f8fa;
+  --sr-ink-2: #b8c7cc;
+  --sr-ink-3: #8fa3aa;
+  --sr-rule: rgba(255, 255, 255, 0.14);
+  --sr-rule-strong: rgba(255, 255, 255, 0.24);
+  --sr-rule-subtle: rgba(255, 255, 255, 0.08);
+
+  /* Semantic Status (always paired with text labels) */
+  --sr-ok: #61d6a1;
+  --sr-ok-bg: rgba(97, 214, 161, 0.12);
+  --sr-ok-border: rgba(97, 214, 161, 0.36);
+
+  --sr-warn: #f2bd68;
+  --sr-warn-bg: rgba(242, 189, 104, 0.12);
+  --sr-warn-border: rgba(242, 189, 104, 0.38);
+
+  --sr-err: #ff7d7d;
+  --sr-err-bg: rgba(255, 125, 125, 0.12);
+  --sr-err-border: rgba(255, 125, 125, 0.38);
+
+  --sr-info: #8ecae6;
+  --sr-info-bg: rgba(142, 202, 230, 0.12);
+  --sr-info-border: rgba(142, 202, 230, 0.34);
+
+  /* Typography */
+  --sr-font-sans: "DM Sans Local", "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --sr-font-sans-vi: "Be Vietnam Pro", "DM Sans Local", system-ui, -apple-system, sans-serif;
+  --sr-font-serif: "Fraunces Local", Georgia, serif;
+  --sr-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --sr-pad: 5vw;
+  --sr-head: clamp(64px, 9.5svh, 88px);
+  --sr-foot: clamp(48px, 7svh, 68px);
+  --sr-max-w: 1440px;
+
+  /* Radii */
+  --sr-r-xs: 6px;
+  --sr-r-sm: 10px;
+  --sr-r-md: 15px;
+  --sr-r-lg: 18px;
+  --sr-r-pill: 9999px;
+
+  /* Shadows */
+  --sr-shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.25);
+  --sr-shadow-md: 0 8px 32px rgba(0, 0, 0, 0.36);
+  --sr-shadow-gold: 0 4px 24px rgba(241, 197, 138, 0.18);
+
+  /* Motion */
+  --sr-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --sr-t-fast: 150ms;
+  --sr-t-med: 220ms;
+  --sr-t-slow: 300ms;
+}
+
+/* Optional Light Admin Mode (subtle editorial warm paper theme for policy/report printing or toggle) */
+[data-theme="light"] {
+  --sr-bg: #f4f1ea;
+  --sr-bg-deep: #eae5da;
+  --sr-petrol: #10242b;
+  --sr-surface: #ffffff;
+  --sr-surface-elev: #fbfaf7;
+  --sr-surface-2: #e3ecee;
+  --sr-surface-glass: rgba(255, 255, 255, 0.92);
+  --sr-surface-glass-hover: rgba(227, 236, 238, 0.96);
+  --sr-gold: #8c5a18;
+  --sr-gold-strong: #6e450f;
+  --sr-gold-muted: rgba(140, 90, 24, 0.1);
+  --sr-gold-border: rgba(140, 90, 24, 0.4);
+  --sr-on-gold: #ffffff;
+  --sr-ink: #0f1f25;
+  --sr-ink-2: #384e55;
+  --sr-ink-3: #576d74;
+  --sr-rule: rgba(15, 31, 37, 0.14);
+  --sr-rule-strong: rgba(15, 31, 37, 0.28);
+  --sr-rule-subtle: rgba(15, 31, 37, 0.08);
+  --sr-ok: #0e7a4e;
+  --sr-ok-bg: rgba(14, 122, 78, 0.1);
+  --sr-ok-border: rgba(14, 122, 78, 0.35);
+  --sr-warn: #8f5c00;
+  --sr-warn-bg: rgba(180, 120, 0, 0.1);
+  --sr-warn-border: rgba(180, 120, 0, 0.35);
+  --sr-err: #b3261e;
+  --sr-err-bg: rgba(179, 38, 30, 0.1);
+  --sr-err-border: rgba(179, 38, 30, 0.35);
+}
+
+html[lang="vi"] {
+  --sr-font-sans: "Be Vietnam Pro", "DM Sans Local", system-ui, -apple-system, sans-serif;
+}

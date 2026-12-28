@@ -1,0 +1,4 @@
+# TESTING STRATEGY
+- **Unit (`tests/unit/`):** Deterministic state transitions, scoring verification (`50 / 100 / 85`, Path D, Overbooked, Noise), graph validator, free-text safety, scrypt/AES-GCM/TOTP crypto, CSV formula escaping, policy extraction & prompt-injection detection, AI adapter fallback contracts.
+- **Integration (`tests/integration/`):** Clean temporary libSQL DB migration + idempotent double seed, 2-org tenant isolation, immutable replay tree with mid-session policy v99 publish pinning test, `clientActionId` idempotency, stale revision 409 check.
+- **End-to-End (`tests/e2e/run_e2e.py`):** Full browser journeys, 12 responsive viewports (`320` to `2560`), broken-image & console-error checks, booking desk PH-214 lookup, EN/VI mid-session toggle, reload survival, 2-context live supervisor handoff accept/return, RBAC 403 checks, cross-tenant API check, and offline HTML backup with `offline=True`.

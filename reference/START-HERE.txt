@@ -1,0 +1,23 @@
+SHIFTRELAY AI   /   AFTER HOURS
+
+1. ZIP extract karo aur index.html browser mein kholo. Image aur fonts HTML mein embedded hain. Sirf index.html copy karke bhi chala sakte ho.
+2. Begin shift dabao. Pehli baar 2, 1, 1 choose karo. Supervisor ki madad ke baad bhi unauthorized refund ka flag dikhega.
+3. Replay opening dabao. Ab 1, 1, 1, 1, 1 choose karo. Dono attempts ke records compare karo.
+4. Doosri attempt mein View decisions kholo. Aakhri decision par Replay from here dabao aur 2 select karo. Pehli attempts history mein rahengi.
+5. Handbook mein policy dekho. VI/EN se language badlo. Browser ki local storage allow ho to progress isi device mein save hogi. Clear practice se data hata sakte ho.
+
+AGENT HANDOFF
+
+Antigravity ya doosre coding agent mein poora extracted ShiftRelay-Cinema folder kholo. Yeh instruction paste karo.
+
+Read MASTER-PROMPT.md in full and execute every applicable requirement in this workspace. Use index.html, assets/ and review/ as the visual and interaction reference. Follow ShiftRelay-Roadmap.md, preserve After Hours, and build the actual application under app/. Run the acceptance journey, fix failures and produce a single verified release ZIP with an evidence ledger. Continue past planning and the first demo. Report blocked items honestly.
+
+Agar agent files nahin padh sakta to MASTER-PROMPT.md ka poora text paste karo aur assets aur screenshots attach karo.
+
+CONTENTS AND LIMITS
+
+Research.html contains links to 148 visual references grouped by design question. Links need internet. The prototype runs offline. Browser storage behavior on local files varies. Use a fresh browser profile for a clean demo. The Vietnamese copy is a draft. The fictional exercise uses scripted replies and a sample scoring rubric. No microphone, network calls, real guest transactions, live AI, production authentication, backend or trainer service are active here. The roadmap and prompt specify that work. No competition submission has been made by this kit.
+
+review/ contains nine browser captures and test results. To rerun, install Python Playwright and its Chromium browser, then run python review/verify.py from the extracted folder. CHROME can point to a compatible Chromium executable. Tests overwrite the review screenshots. Browser checks cover scripted paths and horizontal overflow in Chromium. Real phones, Safari, Firefox, assistive technologies and human translation review are outstanding.
+
+Artwork generated for this concept with OpenAI image generation. DM Sans and Fraunces supplied via Fontsource under the licenses in assets/. The mark and controls use inline vector geometry. The time is fictional. All names, hotel records and policy text are fictional.

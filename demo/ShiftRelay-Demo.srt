@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:05,000
+It is 22:14 at Palm House Hotel. Maya Chen paid for two nights—and her booking cannot be found.
+
+2
+00:00:05,000 --> 00:00:12,000
+Click Begin shift with zero login required. Open Policy §4.2 directly inside the After Hours stage.
+
+3
+00:00:12,000 --> 00:00:19,000
+Switch English to Vietnamese mid-conversation without losing progress, then switch back.
+
+4
+00:00:19,000 --> 00:00:30,000
+Take 1: Promise an immediate refund. ShiftRelay logs the unauthorized promise (50/100, $0 moved) and requires a concrete 22:19 update.
+
+5
+00:00:30,000 --> 00:00:44,000
+Replay opening without erasing Take 1. Query the live simulated booking desk: name-only fails, partner OTA verifies PH-214 and Room 608.
+
+6
+00:00:44,000 --> 00:00:57,000
+Complete verification, check availability, confirm Room 608, and give directions. Take 2 scores 100/100 side by side against Take 1.
+
+7
+00:00:57,000 --> 00:01:06,000
+Open the Decision Log drawer and rewind strictly before Step 5 to test giving only the key (85/100).
+
+8
+00:01:06,000 --> 00:01:15,708
+Browse all 12 playable scenarios with bespoke After Hours artwork and inspect the $99 / $299 pricing & unit-economics estimator.

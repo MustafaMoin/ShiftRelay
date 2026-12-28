@@ -1,0 +1,2 @@
+# SCORING METHODOLOGY
+See `src/modules/scoring/evaluate.ts`. Pure function of recorded `SimulationState` + `attempt_events` + versioned `ScenarioRubric` (never hardcoded by path ID). Categories for Flagship Missing Booking: Empathy (`15`), Reference & dates (`25`), Payment & authority (`25`), Resolution/escalation (`20`), Follow-up (`15`). Unauthorized refund promises always trigger `reviewRequired = true`, zero payment authority points, and `$0.00` moved.

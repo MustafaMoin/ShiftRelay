@@ -1,0 +1,38 @@
+services:
+  shiftrelay-app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      APP_URL: http://localhost:3000
+      DATABASE_URL: file:/app/database/shiftrelay.db
+      SESSION_SECRET: ${SESSION_SECRET:-change-this-32-char-random-secret-prod}
+      MFA_ENCRYPTION_KEY: ${MFA_ENCRYPTION_KEY:-change-this-32-char-random-mfa-key-prod}
+      ENABLE_DEMO_CREDENTIALS: ${ENABLE_DEMO_CREDENTIALS:-false}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      AI_PROVIDER: ${AI_PROVIDER:-auto}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      AGORA_APP_ID: ${AGORA_APP_ID:-}
+      AGORA_APP_CERTIFICATE: ${AGORA_APP_CERTIFICATE:-}
+    volumes:
+      - shiftrelay_db:/app/database
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_DB: shiftrelay
+      POSTGRES_USER: shiftrelay
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_prod}
+    volumes:
+      - shiftrelay_pg:/var/lib/postgresql/data
+      - ./database/migrations/postgres/0001_init.pg.sql:/docker-entrypoint-initdb.d/0001_init.pg.sql:ro
+    ports:
+      - "5432:5432"
+
+volumes:
+  shiftrelay_db:
+  shiftrelay_pg:

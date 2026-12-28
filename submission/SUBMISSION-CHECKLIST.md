@@ -9,7 +9,7 @@
 - [x] Self-contained offline HTML backup (`demo/ShiftRelay-Offline-Demo.html`)
 - [x] Full source code, migrations, seed data, lockfile, Docker, CI, tests, documentation
 - [x] Public GitHub repository push (`https://github.com/MustafaMoin/ShiftRelay`, `main`, commit `b3b60e1`, author `MustafaMoin`)
-- [x] GitHub Actions CI green (`ShiftRelay AI CI` run `52331675715`)
-- [ ] Public live hosting URL *(Pending Vercel plugin sign-in / env vars)*
+- [x] GitHub Actions CI green (`ShiftRelay AI CI` run `52331675715` on `b3b60e1` & run `52336338122` on `2a369d5`)
+- [x] Public live hosting URL verified (`https://shiftrelay-silk.vercel.app`, `dpl_6wtWgsPEFnaJ6yo9EqWjno9vmUGe`, `9/9` live browser checks, zero runtime errors)
 - [ ] Video upload to YouTube/Vimeo *(Excluded per user — ready at `demo/ShiftRelay-Demo.mp4` + `.srt`)*
 - [ ] Final Devpost portal submission click *(Excluded per user — copy ready in `submission/SUBMISSION.md`)*

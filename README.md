@@ -2,8 +2,8 @@
 
 **Policy-grounded hospitality workforce training, immutable decision replay, and live supervisor handoff.**
 
+- **Live Demo:** https://shiftrelay-silk.vercel.app *(Vercel `sin1`, HTTPS, zero-login guest rehearsal; note ephemeral `/tmp` SQLite resets on cold starts — connect Turso `libsql://` for permanent multi-day persistence)*
 - **GitHub:** https://github.com/MustafaMoin/ShiftRelay (`main`, CI green)
-- **Vercel Deploy:** Pre-configured (`vercel.json` `sin1`, SQL migrations traced, `/tmp` fallback + auto-seed for cold starts; set `DATABASE_URL` to Turso `libsql://` for persistent production storage)
 
 > **Notice:** All names, hotel properties (Palm House Hotel, Saigon Harbor Suites), guest profiles (Maya Chen, Minh Trần, Claire Moreau, and EP 04–12 guests), booking codes (`PH-214`, `PH-319`, `PH-407`, `PH-512`–`PH-1203`, `BG-44`), and policy texts (`§4.2`–`§15.1`, `§2.1`) are fictional training fixtures. Zero real reservations, payments, or external hotel mutations execute.
 

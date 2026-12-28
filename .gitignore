@@ -22,3 +22,7 @@ __pycache__/
 next-env.d.ts
 tsconfig.tsbuildinfo
 ShiftRelay-AI-Complete.zip
+
+.vercel
+.env*
+!.env.example

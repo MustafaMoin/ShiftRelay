@@ -26,5 +26,6 @@ Status labels: `VERIFIED` | `IMPLEMENTED BUT UNVERIFIED` | `IN PROGRESS` | `BLOC
 | REQ-20 | Pitch deck (PPTX + PDF), live demo video & copy | VERIFIED | `presentation/*.pptx`, `*.pdf`, **75.7s live-cursor `demo/ShiftRelay-Demo.mp4`**, synced `.srt`, `submission/` |
 | REQ-21 | Business model, unit economics & research | VERIFIED | `business/BUSINESS-MODEL.md`, `financial-model.csv`, `MARKET-RESEARCH.md` |
 | REQ-22 | Complete documentation + audit JSON proofs | VERIFIED | Docs + `documentation/a11y-audit.json` + `documentation/lighthouse-report.json` |
-| REQ-23 | Docker, CI, GitHub push & clean-ZIP extraction test | VERIFIED | Pushed to `github.com/MustafaMoin/ShiftRelay` (`MustafaMoin`), CI green (`52331675715`), ZIP clean-extracted & verified |
-| REQ-24 | Vercel live deploy / API keys / Devpost submit | BLOCKED | Vercel-ready hardening committed; awaiting user Vercel plugin sign-in for live deploy (video upload & Devpost submit excluded per user) |
+| REQ-23 | Docker, CI, GitHub push & clean-ZIP extraction test | VERIFIED | Pushed to `github.com/MustafaMoin/ShiftRelay` (`MustafaMoin`), CI green (`52331675715` & `52336338122`), ZIP clean-extracted & verified |
+| REQ-24 | Live Vercel Production Deployment | VERIFIED | Deployed `https://shiftrelay-silk.vercel.app` (`dpl_6wtWgsPEFnaJ6yo9EqWjno9vmUGe`, `sin1`), HSTS `True`, `9/9` live browser checks PASS, `0` runtime errors |
+| REQ-25 | Optional Live Cloud Keys / Human QA / User Submit | BLOCKED / EXCLUDED | Optional live AI/Agora/Resend/Stripe/Turso/Redis keys + physical device/VI review; video upload & Devpost submit excluded per user |

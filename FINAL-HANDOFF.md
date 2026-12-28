@@ -8,9 +8,10 @@
 ## Summary of Release Status
 - **Competition Build:** `VERIFIED` locally (playable flagship + replay + deck + MP4 walkthrough + offline HTML backup + submission copy).
 - **Full Product Platform:** `VERIFIED` locally across **all 12 complete playable scenarios (`EP 01–12` + Path D)**, 13 versioned policies, 2-org RBAC isolation, Policy Studio, Scenario Builder, Analytics CSV, Auth/MFA, EN/VI i18n, and SSE supervisor room.
-- **GitHub Repository:** https://github.com/MustafaMoin/ShiftRelay (`main`, author `MustafaMoin`, CI run `52331675715` PASS)
-- **External Integrations (Live Cloud):** `BLOCKED` pending user-supplied `GEMINI_API_KEY` / `OPENAI_API_KEY`, `AGORA_APP_ID` / `AGORA_APP_CERTIFICATE`, `RESEND_API_KEY` / `SMTP_URL`, `STRIPE_SECRET_KEY`.
-- **External Deployment & Submission:** Vercel-ready (`vercel.json` `sin1`, `outputFileTracingIncludes` for SQL migrations, `/tmp` fallback + auto-seed + `VERCEL_PROJECT_PRODUCTION_URL` fallback); awaiting user Vercel sign-in for live deploy, plus user demo video upload and Devpost portal submit.
+- **Live Production URL:** https://shiftrelay-silk.vercel.app (`dpl_6wtWgsPEFnaJ6yo9EqWjno9vmUGe`, Vercel `sin1`, `READY`, HSTS `True`, `0` runtime errors, `9/9` live Playwright checks PASS; `ENABLE_DEMO_CREDENTIALS=false` in prod, ephemeral `/tmp/shiftrelay.db` auto-seeded with all 12 cases)
+- **GitHub Repository:** https://github.com/MustafaMoin/ShiftRelay (`main`, author `MustafaMoin`, CI runs `52331675715` & `52336338122` PASS)
+- **External Integrations (Optional Live Keys):** `BLOCKED` pending user-supplied `GEMINI_API_KEY` / `OPENAI_API_KEY`, `AGORA_APP_ID` / `AGORA_APP_CERTIFICATE`, `RESEND_API_KEY` / `SMTP_URL`, `STRIPE_SECRET_KEY`, Turso `DATABASE_URL` (for permanent cloud DB), `UPSTASH_REDIS_REST_URL`/`TOKEN`.
+- **User-Excluded Final 2 Steps:** Demo video upload (`demo/ShiftRelay-Demo.mp4` + `.srt`) and Devpost portal submit (`submission/SUBMISSION.md`).
 
 ## Run Locally
 ```powershell

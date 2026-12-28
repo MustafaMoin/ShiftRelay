@@ -57,7 +57,13 @@ Target URL: `http://127.0.0.1:3000/` (`--preset=desktop`, headless Chrome on loc
 ## 8. Live-Cursor Demo Video (`scripts/record_live_demo.py`)
 - Output: `demo/ShiftRelay-Demo.mp4` (`1,863,792 bytes`, `90 live frames`, `75.708 s`, `1280×720` H.264 `yuv420p`) + synchronized captions `demo/ShiftRelay-Demo.srt`.
 
-## 9. Remaining External / Human-Dependent Items
+## 9. Live Vercel Production Verification (`https://shiftrelay-silk.vercel.app`)
+- **Deployment:** `dpl_6wtWgsPEFnaJ6yo9EqWjno9vmUGe` · Region: `sin1` · Status: **`READY`**
+- **HTTP & Headers:** `200` on `/`, `/api/health` (`databaseMode: sqlite_ephemeral_tmp`, `demoCredentialsEnabled: false`), `/api/capabilities`, `/api/scenarios` (`12` auto-seeded), `/pricing`, `/dashboard`, `/login`, `/robots.txt`, `/sitemap.xml`; `404` on invalid route. `HSTS: True`, zero `'unsafe-eval'`, `XFO: DENY`, `XCTO: nosniff`, `COOP: same-origin`.
+- **Live Playwright Suite (`9/9 PASS`, `0` console errors, `0` 5xx, `0` runtime error logs):** landing hero (`4` images, zero overflow), Booking Desk name-only empty + partner `PH-214` Room `608`, mid-session EN/VI switch, Path A `50/100`, Replay + reload survival + `[50, 100]` comparison, Fork Take 3 `85/100`, mobile `390×844` `/dashboard` (`12` portraits, zero overflow), production demo login locked (`403`), `/pricing`.
+- **Live Screenshots Inspected:** `screenshots/live-vercel-home.png`, `screenshots/live-vercel-compare-50-100.png`.
+
+## 10. Remaining External / Human-Dependent Items
 - **Live Gemini / OpenAI API smoke test:** `BLOCKED` (no API keys supplied).
 - **Live Agora RTC multi-peer audio:** `BLOCKED` (no Agora credentials supplied; authenticated SSE room verified).
 - **Outbound SMTP email / public HTTPS cloud hosting / GitHub push / Devpost portal submit:** `BLOCKED` (requires user accounts/authorization).
